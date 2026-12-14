@@ -16,8 +16,8 @@ public class Remitente {
     }
 
     public void setRut(String rut) {
-        if (rut == null || !rut.matches("[0-9]{7,8}-[0-9kk]")) {
-            throw new IllegalArgumentException("El rut no es valido");
+        if (rut == null || !rut.matches("[0-9]{7,8}-[0-9Kk]")) {
+            throw new IllegalArgumentException("El RUT no es válido");
         }
         this.rut = rut.toUpperCase();
     }

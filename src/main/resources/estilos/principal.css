@@ -1,0 +1,172 @@
+
+/* Configuracion general */
+
+.root {
+    -fx-background-color: #EEF2F7;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #172B4D;
+}
+
+/* Botones */
+
+.button {
+    -fx-background-radius: 8px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+#btnRegistrar {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+}
+
+#btnRegistrar:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+#btnEditar {
+    -fx-background-color: white;
+    -fx-text-fill: #172B4D;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+}
+
+#btnEditar:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+#btnEliminar {
+    -fx-background-color: #DC2626;
+    -fx-text-fill: white;
+}
+
+#btnEliminar:hover {
+    -fx-background-color: #B91C1C;
+}
+
+/* Campo de busqueda */
+
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+    -fx-padding: 8px;
+}
+
+.text-field:focused {
+    -fx-border-color: #2563EB;
+}
+
+/* ComboBox */
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+}
+
+/* Tabla de envios */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #172B4D;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 42px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 38px;
+}
+
+.table-cell {
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px;
+    -fx-text-fill: #172B4D;
+}
+
+/* Colores segun estado del envio */
+
+.table-row-cell.estado-admitido {
+    -fx-background-color: #DBEAFE;
+}
+
+.table-row-cell.estado-bodega {
+    -fx-background-color: #FEF3C7;
+}
+
+.table-row-cell.estado-ruta {
+    -fx-background-color: #FFEDD5;
+}
+
+.table-row-cell.estado-entregado {
+    -fx-background-color: #DCFCE7;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #2563EB;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+/* Indicadores principales */
+
+#lblCantidad,
+#lblCostoTotal,
+#lblPesoTotal {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172B4D;
+}
+
+/* Tarjetas de indicadores */
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 10px;
+    -fx-padding: 20px;
+}
+
+/* Encabezado principal */
+
+.encabezado {
+    -fx-background-color: #172B4D;
+    -fx-padding: 20px;
+}
+
+.encabezado .label {
+    -fx-text-fill: white;
+}
+
+.titulo-principal {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+}

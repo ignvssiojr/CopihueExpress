@@ -1,0 +1,108 @@
+
+/* Configuracion general */
+
+.root {
+    -fx-background-color: #EEF2F7;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #172B4D;
+}
+
+/* Titulo del formulario */
+
+#lblTitulo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172B4D;
+}
+
+/* Campos de texto */
+
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+    -fx-padding: 8px;
+}
+
+.text-field:focused {
+    -fx-border-color: #2563EB;
+}
+
+/* ComboBox */
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #2563EB;
+}
+
+/* Campos deshabilitados */
+
+.text-field:disabled,
+.combo-box:disabled {
+    -fx-background-color: #E2E8F0;
+    -fx-opacity: 0.7;
+}
+
+/* ScrollPane */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #EEF2F7;
+}
+
+/* CheckBox */
+
+.check-box {
+    -fx-text-fill: #172B4D;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #2563EB;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* Botones */
+
+.button {
+    -fx-background-radius: 8px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+#btnGuardar {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+}
+
+#btnGuardar:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+#btnCancelar {
+    -fx-background-color: white;
+    -fx-text-fill: #172B4D;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+}
+
+#btnCancelar:hover {
+    -fx-background-color: #E2E8F0;
+}

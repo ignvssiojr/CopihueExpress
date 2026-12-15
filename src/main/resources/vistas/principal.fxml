@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="650.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controlador.PrincipalController">
+   <top>
+      <VBox prefWidth="100.0" spacing="10.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="15.0" left="20.0" right="20.0" top="15.0" />
+         </padding>
+         <children>
+            <Label styleClass="titulo-principal" text="Copihue Excpress" />
+            <Label styleClass="subtitulo" text="Sistema de gestión de encomiendas" />
+            <HBox alignment="CENTER_LEFT" prefHeight="120.0" prefWidth="40.0" spacing="15.0">
+               <children>
+                  <VBox alignment="CENTER_LEFT" prefHeight="85.0" prefWidth="330.0" spacing="5.0" styleClass="tarjeta">
+                     <children>
+                        <Label text="Envios Registrados" />
+                        <Label fx:id="lblCantidad" text="0" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER_LEFT" prefHeight="85.0" prefWidth="330.0" spacing="5.0" styleClass="tarjeta">
+                     <children>
+                        <Label text="Costo total" />
+                        <Label fx:id="lblCostoTotal" text="\$0" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER_LEFT" prefHeight="85.0" prefWidth="330.0" spacing="5.0" styleClass="tarjeta">
+                     <children>
+                        <Label text="Peso Pendiente" />
+                        <Label fx:id="lblPesoTotal" text="0 kg" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="15.0">
+               <children>
+                  <TextField fx:id="txtBuscar" prefHeight="35.0" prefWidth="400.0" promptText="Buscar por código, RUT o nombre" />
+                  <ComboBox fx:id="cmbTipo" prefHeight="35.0" prefWidth="180.0" promptText="Todos" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <TableView fx:id="tblEnvios" BorderPane.alignment="CENTER">
+        <columns>
+          <TableColumn fx:id="colCodigo" prefWidth="145.0" text="Código" />
+          <TableColumn fx:id="colTipo" prefWidth="120.0" text="Tipo" />
+            <TableColumn fx:id="colRemitente" prefWidth="275.0" text="Remitente" />
+            <TableColumn fx:id="colZona" prefWidth="150.0" text="Zona" />
+            <TableColumn fx:id="colEstado" prefWidth="170.0" text="Estado" />
+            <TableColumn fx:id="colCosto" prefWidth="180.0" text="Costo" />
+        </columns>
+      </TableView>
+   </center>
+   <bottom>
+      <HBox spacing="15.0" BorderPane.alignment="CENTER_LEFT">
+         <padding>
+            <Insets bottom="15.0" left="20.0" right="20.0" top="15.0" />
+         </padding>
+         <children>
+            <Button fx:id="btnRegistrar" mnemonicParsing="false" onAction="#registrarEnvio" prefHeight="40.0" prefWidth="160.0" text="Registrar envío" />
+            <Button fx:id="btnEditar" mnemonicParsing="false" onAction="#editarEnvio" prefHeight="40.0" prefWidth="120.0" text="Editar" />
+            <Button fx:id="btnEliminar" mnemonicParsing="false" onAction="#eliminarEnvio" prefHeight="40.0" prefWidth="120.0" text="Eliminar" />
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>

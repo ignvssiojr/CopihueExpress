@@ -184,6 +184,28 @@ public class FormularioController {
         cmbRemitente.setDisable(nuevo);
     }
 
+    private int leerEntero(TextField campo, String nombre) {
+
+        String valor = campo.getText().trim();
+
+        if (valor.isEmpty()) {
+
+            throw new IllegalArgumentException(
+                    "Debe ingresar " + nombre);
+        }
+
+        try {
+
+            return Integer.parseInt(valor);
+
+        } catch (NumberFormatException e) {
+
+            throw new IllegalArgumentException(
+                    "Debe ingresar un número entero válido para "
+                            + nombre);
+        }
+    }
+
     private Envio construirEnvio(Remitente remitente) {
 
         String codigo = txtCodigo.getText().trim();
@@ -227,8 +249,9 @@ public class FormularioController {
                         ciudad,
                         zona,
                         remitente,
-                        Integer.parseInt(
-                                txtCantidadHojas.getText().trim()),
+                        leerEntero(
+                                txtCantidadHojas,
+                                "la cantidad de hojas"),
                         cmbServicio.getValue());
 
             case "Paquete":
@@ -246,8 +269,7 @@ public class FormularioController {
                         ciudad,
                         zona,
                         remitente,
-                        Integer.parseInt(
-                                txtPeso.getText().trim()),
+                        leerEntero(txtPeso, "el peso"),
                         cmbTamanio.getValue());
 
             case "Carga":
@@ -259,10 +281,10 @@ public class FormularioController {
                         ciudad,
                         zona,
                         remitente,
-                        Integer.parseInt(
-                                txtPeso.getText().trim()),
-                        Integer.parseInt(
-                                txtCantidadBultos.getText().trim()));
+                        leerEntero(txtPeso, "el peso"),
+                        leerEntero(
+                                txtCantidadBultos,
+                                "la cantidad de bultos"));
 
             default:
 
@@ -342,11 +364,6 @@ public class FormularioController {
                 mostrarAlerta(Alert.AlertType.ERROR,
                         "No se pudo registrar el envío");
             }
-
-        } catch (NumberFormatException e) {
-
-            mostrarAlerta(Alert.AlertType.WARNING,
-                    "Debe ingresar números enteros válidos");
 
         } catch (SQLException | IllegalArgumentException e) {
 
